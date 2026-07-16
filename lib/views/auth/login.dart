@@ -3,6 +3,7 @@ import 'package:provider/provider.dart';
 import 'package:saud_apis/provider/user_token.dart';
 import 'package:saud_apis/services/auth.dart';
 import 'package:saud_apis/views/auth/register.dart';
+import 'package:saud_apis/views/task/get_all_task.dart';
 
 class LoginUser extends StatefulWidget {
   const LoginUser({super.key});
@@ -62,7 +63,7 @@ class _LoginUserState extends State<LoginUser> {
                               content: Text("Login Successfully"),
                               actions: [
                                 TextButton(onPressed: (){
-                                  Navigator.push(context, MaterialPageRoute(builder: (context)=> LoginUser()));
+                                  Navigator.push(context, MaterialPageRoute(builder: (context)=> GetAllTask()));
                                 }, child: Text("Okay"))
                               ],
                             );
