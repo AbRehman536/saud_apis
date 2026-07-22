@@ -6,8 +6,10 @@ import 'package:saud_apis/models/taskListing.dart';
 import 'package:saud_apis/provider/user_token.dart';
 import 'package:saud_apis/services/task.dart';
 import 'package:saud_apis/views/task/create_task.dart';
+import 'package:saud_apis/views/task/filter_task.dart';
 import 'package:saud_apis/views/task/get_comp.dart';
 import 'package:saud_apis/views/task/get_inComp.dart';
+import 'package:saud_apis/views/task/search_task.dart';
 import 'package:saud_apis/views/task/update_task.dart';
 
 class GetAllTask extends StatelessWidget {
@@ -28,6 +30,12 @@ class GetAllTask extends StatelessWidget {
           IconButton(onPressed: (){
             Navigator.push(context, MaterialPageRoute(builder: (context)=> GetInCompletedTask()));
           }, icon: Icon(Icons.incomplete_circle)),
+          IconButton(onPressed: (){
+            Navigator.push(context, MaterialPageRoute(builder: (context)=> SearchTask()));
+          }, icon: Icon(Icons.search)),
+          IconButton(onPressed: (){
+            Navigator.push(context, MaterialPageRoute(builder: (context)=> FilterTask()));
+          }, icon: Icon(Icons.filter)),
         ],
       ),
       floatingActionButton: FloatingActionButton(onPressed: (){

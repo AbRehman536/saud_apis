@@ -80,10 +80,10 @@ class TaskService {
   ///Search Task
   Future<TaskListingModel> searchTask(
       {required String token,
-        required String searchTask}) async {
+        required String keyword}) async {
     try {
       http.Response response = await http.get(
-          Uri.parse('$baseURL/todos/search?keywords=$searchTask'),
+          Uri.parse('$baseURL/todos/search?keywords=$keyword'),
           headers: {'Authorization': token});
 
       if (response.statusCode == 200 || response.statusCode == 201) {
