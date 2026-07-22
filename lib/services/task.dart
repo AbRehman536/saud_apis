@@ -77,7 +77,7 @@ class TaskService {
     }
   }
 
-  ///Search Task
+  ///Search Tasks
   Future<TaskListingModel> searchTask(
       {required String token,
         required String keyword}) async {
