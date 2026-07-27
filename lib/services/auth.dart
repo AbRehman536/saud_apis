@@ -87,7 +87,7 @@ class AuthService{
     }
   }
   ///Update Profile
-  Future<UserModel> updateUser({
+  Future<bool> updateUser({
     required String token,
     required String name,
   })async{
@@ -104,7 +104,7 @@ class AuthService{
         })
       );
       if(response.statusCode == 200 || response.statusCode == 201){
-        return UserModel.fromJson(jsonDecode(response.body));
+        return true;
       }
       else{
         throw Exception("Failed to Update Profile");

@@ -5,6 +5,7 @@ import 'package:provider/provider.dart';
 import 'package:saud_apis/models/taskListing.dart';
 import 'package:saud_apis/provider/user_token.dart';
 import 'package:saud_apis/services/task.dart';
+import 'package:saud_apis/views/profile/get_profile.dart';
 import 'package:saud_apis/views/task/create_task.dart';
 import 'package:saud_apis/views/task/filter_task.dart';
 import 'package:saud_apis/views/task/get_comp.dart';
@@ -36,6 +37,9 @@ class GetAllTask extends StatelessWidget {
           IconButton(onPressed: (){
             Navigator.push(context, MaterialPageRoute(builder: (context)=> FilterTask()));
           }, icon: Icon(Icons.filter)),
+          IconButton(onPressed: (){
+            Navigator.push(context, MaterialPageRoute(builder: (context)=> GetProfile()));
+          }, icon: Icon(Icons.person)),
         ],
       ),
       floatingActionButton: FloatingActionButton(onPressed: (){

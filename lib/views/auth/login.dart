@@ -55,6 +55,7 @@ class _LoginUserState extends State<LoginUser> {
                         userTokenProvider.setToken(val.token.toString());
                         await AuthService().getUser(token: val.token.toString())
                         .then((value){
+                          userTokenProvider.setUser(value);
                           isLoading = false;
                           setState(() {});
                           showDialog(
